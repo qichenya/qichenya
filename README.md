@@ -15,7 +15,7 @@
 ---
 
 ## **联系方式**  
--  **Email**: [qichenawa@outlook.com](mailto:qichenawa@outlook.com)  
+-  **Email**: [qichen@qichen.ink](mailto:qichen@qichen.ink)  
 -  **QQ**: 3654280169  
 -  **GitHub**: [qichenya](https://github.com/qichenya) 
 -  **WeChat**：init_studio
